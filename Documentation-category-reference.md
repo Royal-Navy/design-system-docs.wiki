@@ -5,8 +5,6 @@ This page contains the tagged categories for the documentation site. Use it as r
 - Button
 - Button Group
 - Context Menu
-- Dialog & Modal
-- Drawer
 - Dropdown
 - Popover
 - Progress Indicator
@@ -21,6 +19,8 @@ This page contains the tagged categories for the documentation site. Use it as r
 - Card
 - Container
 - Panel
+- Dialog & Modal
+- Drawer
 
 #### Forms
 - Text Input
